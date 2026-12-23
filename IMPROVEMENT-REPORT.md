@@ -6,7 +6,7 @@
 | Authors | Fasheng Xu, Jing Hou, Wei Chen and Karen Xie, 2025 |
 | Version used | arXiv 2506.00532 version 2, 24 March 2026, https://arxiv.org/abs/2506.00532v2 |
 | Census score before | 3 of 7: a theoretical model stated in full, with no number of its own; no code published |
-| Census score after | 6 of 7, proposed: our code, run on the printed parameters, gives the authors' curves in Figure 2, the figure of the main output, which is itself in words. Marks "our code", "parameters as printed", "matched on the authors' figure" |
+| Census score after | 6 of 7: our code, run on the printed parameters, gives the authors' curves in Figure 2, the figure of the main output, which is itself in words. Marks "our code", "parameters as printed", "matched on the authors' figure" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (searches, plan, code, checks, report; a second agent on the same model repeated the checks and corrected the report), under the census project's improvement protocol |
 | Cost | 3.14 dollars at API list prices: 1.56 for the searches, the code and its checks and 1.58 for the second check and this repository |
