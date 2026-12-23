@@ -1,0 +1,44 @@
+figure	item	rt	value
+2a	curve	0.001	0.65012
+2a	curve	0.1	0.66191
+2a	curve	0.2	0.67427
+2a	curve	0.3	0.68710
+2a	curve	0.4	0.70043
+2a	curve	0.5	0.71429
+2a	curve	0.6	0.72870
+2a	curve	0.7	0.74371
+2a	curve	0.8	0.80000
+2a	curve	0.9	0.90000
+2a	curve	0.999	0.99900
+2a	vertical_line		0.75170
+2a	lowest_point_of_curve		0.65001
+2b	curve	0.001	0.65027
+2b	curve	0.1	0.67850
+2b	curve	0.2	0.70961
+2b	curve	0.3	0.74371
+2b	curve	0.4	0.78125
+2b	curve	0.5	0.82278
+2b	curve	0.6	0.86898
+2b	curve	0.7	0.92068
+2b	curve	0.8	0.97892
+2b	curve	0.9	1.00000
+2b	curve	0.999	1.00000
+2b	vertical_line		0.83277
+2b	lowest_point_of_curve		0.65003
+3a	curve	0.001	3.36787
+3a	curve	0.05	3.34188
+3a	curve	0.1	3.31778
+3a	curve	0.15	3.29650
+3a	curve	0.2	3.27847
+3a	curve	0.25	3.26426
+3a	curve	0.3	3.25453
+3a	curve	0.35	3.25015
+3a	curve	0.4	3.25218
+3a	curve	0.45	3.26202
+3a	curve	0.5	3.28150
+3a	curve	0.55	3.31305
+3a	curve	0.6	3.44000
+3a	curve	0.649	3.77504
+3a	vertical_line		0.36051
+3a	lowest_point_of_curve		3.25000
+3a	no_ai_line		3.36840

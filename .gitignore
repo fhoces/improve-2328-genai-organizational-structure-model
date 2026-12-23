@@ -1,0 +1,7 @@
+__pycache__/
+*.pdf
+*.zip
+*.gz
+*.tar
+*.tex
+improved/inputs/src_v*/

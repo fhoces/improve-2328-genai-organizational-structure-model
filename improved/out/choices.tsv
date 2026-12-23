@@ -1,0 +1,7 @@
+choice	options	chosen	why	place in the paper
+how the firm's problem is solved	the paper's formulas; a numerical search	numerical search (solver A) for every comparison; formulas (solver B) as a second opinion	the formulas alone would test the paper against itself; the paper does not say how its figures were computed	Equations 1 and 2 (PDF pages 10 and 12)
+what is compared in Figure 2	the level of knowledge; its rise above the level before AI	the rise	levels near 0.65 would pass a 4 percent rule almost anywhere	Figure 2 (PDF page 14)
+small rises	4 percent; an absolute limit	within 0.001 where the rise is below 0.025	a percentage of a number near zero says nothing; it covers 3 of 22 points	not stated
+values of r_t read off the curves	any	0.001, 0.1 to 0.9 by 0.1, 0.999	round values fixed before the model was written; the curves do not reach 0 or 1 exactly	not stated
+ranges of the 2,000 random sets	any inside the paper's limits	k 0.05 to 2; w 0.02 to 1; t_c 2 to 98 percent of its limit; t_v, t_r and r_t 0.02 to 0.98 with t_v + t_r above 1; h up to 98 percent of the threshold found	the paper gives limits and no ranges; the edges are left out because there the rise goes to zero	PDF pages 9, 11 and 12
+whether profit must be positive	require it; do not	not required	the paper does not require it	not stated

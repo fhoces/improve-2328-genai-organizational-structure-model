@@ -1,0 +1,26 @@
+M1 Figure 2a: 11 of 11 points hold; largest gap in the level 0.00000; at rt = 0.5 this code 0.7143, authors 0.7143, before AI 0.6500
+M2 Figure 2b: 11 of 11 points hold; largest gap in the level 0.00000; at rt = 0.5 this code 0.8228, authors 0.8228, before AI 0.6500
+M3 Figure 2a, floor binds: this code 0.7517, authors 0.7517, +0.00%
+M3 Figure 2b, knowledge reaches 1: this code 0.8333, authors 0.8328, +0.07%
+M4 random sets: 2000; adoption can pay at some error rate in 1748; tested 1748
+M4 knowledge above the level before AI: 1748 of 1748; smallest rise 0.000007
+M4 does not fall when AI can do more: 1720 of 1720; does not rise with the error rate: 1697 of 1697
+M4 contrast, error rate above (1 - tv)/tr and few tasks: knowledge below the level before AI and adoption does not pay: 2000 of 2000
+T1 solver A against Lemma 1, Proposition 1, Lemma 2: largest gaps 8.3e-08, 9.7e-07, 2.1e-11; where no error rate pays, the formula of Lemma 2 is at most -0.0031
+Beside the rule, Figure 3a: 14 of 14 points within 4%, largest gap 0.00%; dashed line 3.3684 against 3.3684; turning point 0.3603 against 0.3605
+Beside the rule, k times 0.9: points that would miss, 2a 9 of 11, 2b 9 of 11; knowledge before AI 0.6778
+Beside the rule, k times 1.1: points that would miss, 2a 3 of 11, 2b 2 of 11; knowledge before AI 0.6273
+Beside the rule, w times 0.9: points that would miss, 2a 3 of 11, 2b 2 of 11; knowledge before AI 0.6250
+Beside the rule, w times 1.1: points that would miss, 2a 3 of 11, 2b 2 of 11; knowledge before AI 0.6750
+Beside the rule, tc times 0.9: points that would miss, 2a 10 of 11, 2b 9 of 11; knowledge before AI 0.5850
+Beside the rule, tc times 1.1: points that would miss, 2a 10 of 11, 2b 10 of 11; knowledge before AI 0.7150
+Beside the rule, tv times 0.9: points that would miss, 2a 7 of 11, 2b 8 of 11; knowledge before AI 0.6500
+Beside the rule, tv times 1.1: points that would miss, 2a 7 of 11, 2b 9 of 11; knowledge before AI 0.6500
+Beside the rule, tr times 0.9: points that would miss, 2a 7 of 11, 2b 0 of 11; knowledge before AI 0.6500
+Beside the rule, tr times 1.1: points that would miss, 2a 7 of 11, 2b 0 of 11; knowledge before AI 0.6500
+M1: passed
+M2: passed
+M3: passed
+M4: passed
+T1: passed
+Match rule (M1 to M4): holds

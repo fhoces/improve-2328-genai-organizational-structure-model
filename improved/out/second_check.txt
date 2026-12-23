@@ -1,0 +1,17 @@
+1. Before AI: 0.6500, the start of the authors' axis is 0.65: agrees
+1. Figure 2a: at rt = 0.5 0.7143 against 0.7143; largest gap in the level at 11 readings 0.000004: agrees
+1. Figure 2a: adopting AI lowers cost at all 11: agrees
+1. Figure 2b: at rt = 0.5 0.8228 against 0.8228; largest gap in the level at 11 readings 0.000005: agrees
+1. Figure 2b: adopting AI lowers cost at all 11: agrees
+1. Figure 3a: largest gap in workers per expert at 14 readings 0.000004: agrees
+2. One parameter off by 10 percent: readings that miss, of 22: k- 18, k+ 5, w- 5, w+ 5, tc- 19, tc+ 20, tv- 15, tv+ 16, tr- 7, tr+ 7
+2.    readings that miss for none of the ten moves: 2 (2a at 0.001, 2b at 0.001); for no move of tv or tr: 6 (2a at 0.001, 2a at 0.8, 2a at 0.9, 2a at 0.999, 2b at 0.001, 2b at 0.999)
+2. One parameter off by 5 percent: readings that miss, of 22: k- 2, k+ 2, w- 2, w+ 2, tc- 19, tc+ 18, tv- 15, tv+ 15, tr- 7, tr+ 7
+2.    readings that miss for none of the ten moves: 2 (2a at 0.001, 2b at 0.001); for no move of tv or tr: 7 (2a at 0.001, 2a at 0.8, 2a at 0.9, 2a at 0.999, 2b at 0.001, 2b at 0.9, 2b at 0.999)
+2. One parameter off by 2 percent: readings that miss, of 22: k- 0, k+ 0, w- 0, w+ 0, tc- 2, tc+ 2, tv- 6, tv+ 6, tr- 2, tr+ 1
+2.    readings that miss for none of the ten moves: 14 (2a at 0.001, 2a at 0.1, 2a at 0.999, 2b at 0.001, 2b at 0.1, 2b at 0.2, 2b at 0.3, 2b at 0.4, 2b at 0.5, 2b at 0.6, 2b at 0.7, 2b at 0.8, 2b at 0.9, 2b at 0.999); for no move of tv or tr: 16 (2a at 0.001, 2a at 0.1, 2a at 0.8, 2a at 0.9, 2a at 0.999, 2b at 0.001, 2b at 0.1, 2b at 0.2, 2b at 0.3, 2b at 0.4, 2b at 0.5, 2b at 0.6, 2b at 0.7, 2b at 0.8, 2b at 0.9, 2b at 0.999)
+2. k and w both halved: 0 of 22 miss (only the ratio of w to k matters for knowledge)
+3. Random sets 20000, adopting AI pays in 8212, knowledge asked of workers is higher in 8212: agrees
+4. Figure 2a: largest gap in the level at the 1000 points stored in the drawing 0.000000: agrees
+4. Figure 2b: largest gap in the level at the 1000 points stored in the drawing 0.000000: agrees
+Second check: all agree
